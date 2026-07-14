@@ -155,7 +155,7 @@ Two distinct roles govern the platform:
 
 | Role | Username | Password |
 |---|---|---|
-| Admin | `biat_admin` | `biat6767` |
+| Admin | `biat_admin` | `biat6969` |
 | Developer | `biat_dev` | `dev1234` |
 
 ---
