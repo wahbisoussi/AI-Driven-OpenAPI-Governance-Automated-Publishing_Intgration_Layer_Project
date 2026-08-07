@@ -1,5 +1,6 @@
 from fastapi import FastAPI
-from fastapi.middleware.cors import CORSMiddleware
+#from fastapi.middleware.cors import CORSMiddleware
+from starlette.middleware.cors import CORSMiddleware
 from contextlib import asynccontextmanager
 from sqlalchemy import text
 from app.db.base import Base
@@ -108,7 +109,8 @@ app.add_middleware(
 app.include_router(auth.router, prefix="/api/v1/auth", tags=["Authentication"])
 app.include_router(specs.router, prefix="/api/v1/specs", tags=["Specifications"])
 
-Instrumentator().instrument(app).expose(app)
+# Temporarily disable Prometheus instrumentation because it is incompatible with the current FastAPI router setup.
+# Instrumentator().instrument(app).expose(app)
 
 @app.get("/")
 def read_root():
