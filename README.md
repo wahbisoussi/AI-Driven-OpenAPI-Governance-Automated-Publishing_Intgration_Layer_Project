@@ -352,6 +352,6 @@ review processes were creating bottlenecks and inconsistency across teams.
 
 ## Author
 
-**Wahbi Soussi** — Backend Software Engineer  
+**Wahbi Soussi** — Backend Engineer  
 [linkedin.com/in/wahbisoussi](https://linkedin.com/in/wahbisoussi) | [github.com/wahbisoussi](https://github.com/wahbisoussi)  
 wahbi.soussi@gmail.com
