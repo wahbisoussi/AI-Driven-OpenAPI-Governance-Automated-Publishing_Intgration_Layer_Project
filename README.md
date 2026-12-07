@@ -327,12 +327,14 @@ status with the Unlimited tier policy pre-assigned. No manual steps required.
 
 ## Project Context
 
-Designed and built as a Final Year Engineering Project (Projet de Fin d'Études — PFE)
-at ESPRIT School of Engineering (Bac+5), in collaboration with BIAT's IT division.
+Designed and built as a Final Year Engineering Project (Projet de Fin d'Études / PFE)
+at ESPRIT School of Engineering, in collaboration with BIAT-IT division.
 
 The project addresses a real production need: governing a growing catalog of internal
 and external APIs across one of Tunisia's largest banking institutions, where manual
 review processes were creating bottlenecks and inconsistency across teams.
+
+This is a Small DEMO of the Projects Workflow Posted on **Linkedin**: https://www.linkedin.com/posts/wahbisoussi_apigovernance-fintech-enterprisearchitecture-ugcPost-7504161977280167936-JeJ7/ 
 
 **Deliverables:**
 - Comprehensive API Style Guide aligned with Microsoft REST Guidelines
